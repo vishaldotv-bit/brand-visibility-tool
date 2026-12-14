@@ -1,0 +1,6 @@
+streamlit>=1.50
+anthropic>=1.0
+openai>=2.0
+plotly>=6.0
+pandas>=2.2
+google-genai>=1.40
