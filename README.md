@@ -1,5 +1,7 @@
 # LLM Brand Visibility
 
+**Live app:** https://llm-brand-visibility.streamlit.app/
+
 Checks how often AI assistants recommend a brand, compared with its competitors, when a shopper asks a question that names no brand.
 
 ## What it does
